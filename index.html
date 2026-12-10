@@ -8,11 +8,8 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-      <!-- Menu latéral -->
-    <nav>
-        <button id="menu-button">☰ Menu</button>
-    </nav>
   <header>
+
         <!-- Zone logo -->
         <div class="logo">
             <p>LOGO</p>
@@ -31,6 +28,11 @@
     <nav>
       <a href="index.html">Accueil</a>
     </nav>
+
+              <!-- Menu latéral -->
+    <nav>
+        <button id="menu-button">☰ Menu</button>
+    </nav>
   </header>
 
   <main>
@@ -40,20 +42,23 @@
       <div class="presentation-contenu">
 
         <!-- Image ou illustration -->
-        <div class="vidéo-jeu">
-            <p>vidéo du jeu</p>
+        <div class="image-jeu">
+          <img src="img/20261210_075302.jpg">
+            <p></p>
+            
         </div>
                         <!-- Texte de présentation -->
                 <div class="description-jeu">
                     <p>
                         Le Stratégo est un jeu de stratégie qui oppose deux armées.
                         Chaque joueur doit protéger son drapeau tout en essayant de
-                        capturer celui de son adversaire.
+                        s'emparer celui de son adversaire.
                     </p>
 
                     <p>
                         Le suspense est permanent car les pièces sont cachées.
                         Il faut réfléchir, observer et anticiper les actions ennemies.
+                        Chaque joueur possède une armée de différentes pièces.
                     </p>
                 </div>
 
@@ -67,10 +72,11 @@
             <h2>Règles</h2>
 
             <ul>
-                <li>Chaque joueur possède une armée de pièces différentes.</li>
                 <li>Le but est de capturer le drapeau adverse.</li>
-                <li>Les pièces ont des grades qui déterminent leur puissance.</li>
-                <li>Certaines pièces ont des capacités spéciales.</li>
+                <li>le drapeau et les bombes ne peuvent pas bouger, lorsqu'elles sont sur une case elles ne se dépaceront pas pendant la partie.</li>
+                <li>Les joueurs déplacent leurs pièce  d'une case à tour de rôle.</li>
+                <li>Les pièces sont classées suivant des grades militire qui déterminent leur valeur (puissance).</li>
+                <li>On doit disposer les pièces de façon stratégique afin de bien défendre notre drapeau et de ruser pour attaquer.</li>
             </ul>
 
         </section>
@@ -88,18 +94,35 @@
                 </tr>
 
                 <tr>
-                    <td>Attaquer</td>
+                    <td>disposition</td>
                     <td>
-                        Une pièce attaque une pièce adverse pour essayer de la
-                        capturer.
+                        Les pièces sont disposées de façon à ce que l'adversaire ne puisse pas les voir (images tournées vers soi)
                     </td>
                 </tr>
 
                 <tr>
+                    <td>Attaquer</td>
+                    <td>
+                        Une pièce lance un "combat" en touchant la pièce adverse  et les joueurs nomment le grade ce celle-ci.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>gagner ou perdre</td>
+                    <td>
+                        Après l'avoir nommé, le grade dit "superieur" gagne et "l'inferieur" perd. 
+                          Si celui qui a lancé le "combat" gagne, alors il prend la place de la pièce "détruite" et celle-ci est enlevé du plateau.
+                        Si celui qui n'a pas lancé le combat gagne, alors il reste sur la case sur laquelle il a été attaqué et la pièce "détruite" est enlevé du plateau.
+                        Si elles sont de même rang, alors les duex sont détruite et sont enlevé du plateau
+                    </td>
+                </tr>
+
+
+                <tr>
                     <td>Bouger</td>
                     <td>
-                        Une pièce se déplace sur une case voisine selon les
-                        règles du jeu.
+                        Une pièce se déplace sur une case voisine en direction de l'armée adverse. 
+                        Attention: Les pièces ne peuvent pas se déplacer en diagonale.
                     </td>
                 </tr>
 
