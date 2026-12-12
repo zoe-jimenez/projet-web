@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Découvrir le stratégo pour les débutants</title>
+  <title>Découvrir le stratego pour les débutants</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -11,9 +11,8 @@
   <header>
 
         <!-- Zone logo -->
-        <div class="logo">
-          <img src="img/logo-drapeaux.png">
-            <p>Logo</p>
+        <div class="logo-drapeaux">
+          <img src="img/logo-drapeaux.png" class="logo-img" alt="Logo Stratego">
         </div>
 
         <!-- Bouton de changement de langue -->
@@ -25,7 +24,7 @@
         <button id="theme-button">
             Mode sombre
         </button>
-    <h1>Découvrir le stratégo pour les débutants</h1>
+    <h1>Découvrir le stratego pour les débutants</h1>
     <nav>
       <a href="index.html">Accueil</a>
     </nav>
@@ -39,7 +38,7 @@
   <main>
     <p>Site en construction.</p>
     <section class="presentation">
-      <h2>à la découverte du Stratégo</h2>
+      <h2>À la découverte du Stratego</h2>
       <div class="presentation-contenu">
 
         <!-- Image ou illustration -->
@@ -51,15 +50,14 @@
                         <!-- Texte de présentation -->
                 <div class="description-jeu">
                     <p>
-                        Le Stratégo est un jeu de stratégie qui oppose deux armées.
-                        Chaque joueur doit protéger son drapeau tout en essayant de
-                        s'emparer celui de son adversaire.
+                        Le Stratego est un jeu de stratégie, mémoire et de bluff opposant deux armées.
+                        Le but du jeu est de s'emparer du drapeau de l'adversaire tout en protégeant son propre drapeau.
                     </p>
 
                     <p>
                         Le suspense est permanent car les pièces sont cachées.
                         Il faut réfléchir, observer et anticiper les actions ennemies.
-                        Chaque joueur possède une armée de différentes pièces.
+                        Chaque joueur possède une armée composée des mêmes pièces classées par grade militaire.
                     </p>
                 </div>
 
@@ -74,10 +72,10 @@
 
             <ul>
                 <li>Le but est de capturer le drapeau adverse.</li>
-                <li>le drapeau et les bombes ne peuvent pas bouger, lorsqu'elles sont sur une case elles ne se dépaceront pas pendant la partie.</li>
-                <li>Les joueurs déplacent leurs pièce  d'une case à tour de rôle.</li>
-                <li>Les pièces sont classées suivant des grades militire qui déterminent leur valeur (puissance).</li>
-                <li>On doit disposer les pièces de façon stratégique afin de bien défendre notre drapeau et de ruser pour attaquer.</li>
+                <li>Le drapeau et les bombes ne peuvent pas bouger, lorsqu'elles sont sur une case elles ne se déplaceront pas pendant la partie.</li>
+                <li>Les joueurs déplacent leurs pièce d'une case à tour de rôle.</li>
+                <li>Les pièces sont classées suivant des grades militaires qui déterminent leur valeur (puissance).</li>
+                <li>On doit disposer ses pièces de façon stratégique afin de bien défendre son drapeau tout en étant assez rusé lors de l'attaque.</li>
             </ul>
 
         </section>
@@ -91,30 +89,30 @@
 
                 <tr>
                     <th>Action</th>
-                    <th>Explication</th>
+                    <th>Explications</th>
                 </tr>
 
                 <tr>
-                    <td>disposition</td>
+                    <td>Mise en place</td>
                     <td>
-                        Les pièces sont disposées de façon à ce que l'adversaire ne puisse pas les voir (images tournées vers soi)
+                        Les pièces sont disposées de façon à ce que l'adversaire ne puisse pas voir leurs grades (face visible tournée vers soi)
                     </td>
                 </tr>
 
                 <tr>
                     <td>Attaquer</td>
                     <td>
-                        Une pièce lance un "combat" en touchant la pièce adverse  et les joueurs nomment le grade ce celle-ci.
+                        Une pièce lance un "combat" en touchant la pièce adverse  et les joueurs nomment le grade de leurs pièces respectives.
                     </td>
                 </tr>
 
                 <tr>
-                    <td>gagner ou perdre</td>
+                    <td>Combat</td>
                     <td>
-                        Après l'avoir nommé, le grade dit "superieur" gagne et "l'inferieur" perd. 
-                          Si celui qui a lancé le "combat" gagne, alors il prend la place de la pièce "détruite" et celle-ci est enlevé du plateau.
-                        Si celui qui n'a pas lancé le combat gagne, alors il reste sur la case sur laquelle il a été attaqué et la pièce "détruite" est enlevé du plateau.
-                        Si elles sont de même rang, alors les duex sont détruite et sont enlevé du plateau
+                        Après l'avoir nommé, le grade dit "supérieur" gagne et "l'inférieur" perd. 
+                          Si l'attaquant gagne, il prend la place du défenseur et cette dernière est enlevée du plateau.
+                        Si le défenseur gagne, alors la pièce reste sur la case sur laquelle elle a été attaquée et la pièce attaquante est enlevée du plateau.
+                        Si les deux pièces sont de même rang, alors les deux sont capturées et sont enlevées du plateau.
                     </td>
                 </tr>
 
@@ -122,7 +120,7 @@
                 <tr>
                     <td>Bouger</td>
                     <td>
-                        Une pièce se déplace sur une case voisine en direction de l'armée adverse. 
+                        Une pièce se déplace sur une case voisine à la sienne dans une des quatres directions cardinales. 
                         Attention: Les pièces ne peuvent pas se déplacer en diagonale.
                     </td>
                 </tr>
