@@ -14,3 +14,9 @@ themeButton.addEventListener("click", function () {
     }
 
 });
+
+const boutonMenu = document.getElementById("menu-button");
+const listeMenu = document.getElementById("menu-liste");
+boutonMenu.addEventListener("click", () => {
+    listeMenu.classList.toggle("cache");
+})
