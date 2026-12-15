@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiérarchisation des pièces</title>
+    <style>
+        /* Variables pour le mode clair et sombre */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #222222;
+            --card-bg: #f4f4f4;
+            --border-color: #cccccc;
+            --base-font-size: 16px;
+        }
+
+        body.dark-mode {
+            --bg-color: #1e1e1e;
+            --text-color: #f0f0f0;
+            --card-bg: #2d2d2d;
+            --border-color: #555555;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-size: var(--base-font-size);
+            margin: 0;
+            padding: 0;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* --- HEADER --- */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 30px;
+            border-bottom: 2px solid var(--border-color);
+            gap: 15px;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo {
+            font-weight: bold;
+            padding: 8px 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        .header-title {
+            flex-grow: 1;
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            border: 1px solid var(--border-color);
+            padding: 8px;
+        }
+
+        .header-controls {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 8px;
+        }
+
+        button {
+            padding: 6px 12px;
+            cursor: pointer;
+            background-color: var(--card-bg);
+            color: var(--text-color);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+        }
+
+        /* --- MAIN --- */
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            font-size: 1.8em;
+            margin-bottom: 30px;
+        }
+
+        /* Blocs alternés Description / Image */
+        .piece-row {
+            display: flex;
+            align-items: stretch;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        /* Inverse l'ordre pour les lignes paires (Image à gauche, Description à droite) */
+        .piece-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .description {
+            flex: 3;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        .image-box {
+            flex: 1;
+            min-width: 180px;
+            min-height: 150px;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 30px;
+            margin-top: 50px;
+            border-top: 2px solid var(--border-color);
+        }
+
+        .footer-author {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- EN-TÊTE -->
+    <header>
+        <div class="header-left">
+            <nav>
+                <button id="menu-btn">Menu</button>
+            </nav>
+            <div class="logo">Logo</div>
+            <button id="lang-btn">Fr / En</button>
+        </div>
+
+        <div class="header-title" data-fr="Titre du site" data-en="Website Title">
+            Titre du site
+        </div>
+
+        <div class="header-controls">
+            <button id="theme-btn">Mode sombre / clair</button>
+            <label for="font-slider">
+                <span data-fr="Taille du texte :" data-en="Text size:">Taille du texte :</span>
+                <input type="range" id="font-slider" min="12" max="24" value="16">
+            </label>
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <h1 data-fr="Hiérarchisation des pièces" data-en="Room Hierarchy">
+            Hiérarchisation des pièces
+        </h1>
+
+        <!-- Bloc 1 : Description à gauche, Image à droite -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Pièce 1" data-en="Room 1">Pièce 1</h2>
+                <p data-fr="Insérez ici la description de la première pièce..." 
+                   data-en="Insert the description of the first room here...">
+                    Insérez ici la description de la première pièce...
+                </p>
+            </div>
+            <div class="image-box">
+                <!-- Remplacez src par le chemin de votre image -->
+                <span>Image 1</span>
+            </div>
+        </section>
+
+        <!-- Bloc 2 : Image à gauche, Description à droite (automatique via CSS) -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Pièce 2" data-en="Room 2">Pièce 2</h2>
+                <p data-fr="Insérez ici la description de la deuxième pièce..." 
+                   data-en="Insert the description of the second room here...">
+                    Insérez ici la description de la deuxième pièce...
+                </p>
+            </div>
+            <div class="image-box">
+                <span>Image 2</span>
+            </div>
+        </section>
+
+        <!-- Bloc 3 : Description à gauche, Image à droite -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Pièce 3" data-en="Room 3">Pièce 3</h2>
+                <p data-fr="Insérez ici la description de la troisième pièce..." 
+                   data-en="Insert the description of the third room here...">
+                    Insérez ici la description de la troisième pièce...
+                </p>
+            </div>
+            <div class="image-box">
+                <span>Image 3</span>
+            </div>
+        </section>
+
+        <!-- Bloc 4 : Image à gauche, Description à droite -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Pièce 4" data-en="Room 4">Pièce 4</h2>
+                <p data-fr="Insérez ici la description de la quatrième pièce..." 
+                   data-en="Insert the description of the fourth room here...">
+                    Insérez ici la description de la quatrième pièce...
+                </p>
+            </div>
+            <div class="image-box">
+                <span>Image 4</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <div class="footer-credits">
+            <a href="#credits" data-fr="Crédits" data-en="Credits">Crédits</a>
+        </div>
+        <div class="footer-sources">
+            <a href="#sources" data-fr="Sources" data-en="Sources">Sources</a>
+        </div>
+        <div class="footer-author">
+            Zoé Jimenez<br>
+            OC info 3M
+        </div>
+    </footer>
+
+  
+</body>
+</html>
