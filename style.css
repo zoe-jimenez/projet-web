@@ -369,6 +369,89 @@ body.dark-mode .logo {
   animation-range-end: normal;
 }
 
+.image-box {
+    display: flex;
+    gap: 10px; 
+    background-color: #1a233a;
+    padding: 6px 12px;
+    border-radius: 8px;
+    height: 250px;
+    box-sizing: border-box;
+}
+
+.flag img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.marshal img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.general img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.colonel img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.major img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.capitain img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.lieutenant img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.sergeant img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.demineur img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.eclaireur img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.espion img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+.bombe img{
+    height: auto;
+    width: 300px;
+    border-radius: 8px;
+}
+
+
 
 
 .cache{

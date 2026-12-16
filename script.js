@@ -15,13 +15,6 @@ themeButton.addEventListener("click", function () {
 
 });
 
-const boutonMenu = document.getElementById("menu-button");
-const listeMenu = document.getElementById("menu-liste");
-boutonMenu.addEventListener("click", (e) => {
-    e.stopPropagation();
-    listeMenu.classList.toggle("cache");
-});
-
 window.addEventListener("click", () => {
     if (!listeMenu.classList.contains("cache")){
         listeMenu.classList.add("cache");
@@ -37,3 +30,6 @@ boutons[0].addEventListener('click', () =>{
 boutons[1].addEventListener('click', () => {
     darkpattern.classList.add('cache');
 });
+
+
+
