@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Stratego for Beginners</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo-drapeaux">
+            <img src="img/logo-drapeaux.png" class="logo-img" alt="Stratego Logo">
+        </div>
+
+        <!-- Language switch button -->
+        <button id="language-button">
+            FR / EN
+        </button>
+
+        <!-- Dark / light mode button -->
+        <button id="theme-button">
+            Dark Mode
+        </button>
+
+        <h1 data-key="titre-principal">Discover Stratego for Beginners</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pieces.html">The Pieces</a>
+            <a href="strategies.html">Strategies</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <h1 data-fr="Hiérarchisation des pièces" data-en="Piece Hierarchy">
+            Piece Hierarchy
+        </h1>
+
+        <!-- PIECE 1: FLAG -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Le drapeau" data-en="The Flag">
+                    The Flag
+                </h2>
+
+                <p data-fr="C'est la fierté de votre armée, c'est pourquoi il faut le défendre à tout prix ! Une fois placé sur le terrain, un drapeau ne peut ni se déplacer, ni attaquer. Le drapeau est capturé lorsqu'une pièce adverse l'attaque, quelle que soit son rang. Il sera donc raisonnable de protéger son drapeau par quelques bombes."
+                   data-en="The flag is the pride of your army, which is why you must defend it at all costs! Once placed on the battlefield, the flag cannot move or attack. The flag is captured whenever an enemy piece attacks it, regardless of its rank. Therefore, it is wise to protect your flag with a few bombs.">
+                    The flag is the pride of your army, which is why you must defend it at all costs!
+                    Once placed on the battlefield, the flag cannot move or attack.
+                    The flag is captured whenever an enemy piece attacks it, regardless of its rank.
+                    Therefore, it is wise to protect your flag with a few bombs.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/flag.jpg" class="flag-img" alt="Stratego Flag">
+            </div>
+        </section>
+
+        <!-- PIECE 2: MARSHAL -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Le maréchal" data-en="The Marshal">
+                    The Marshal
+                </h2>
+
+                <p data-fr="Soldat le plus expérimenté sur le champ de bataille, le maréchal, de rang 10, est la pièce la plus forte de votre armée. Lorsqu'il attaque, il élimine forcément le défenseur à moins que celui-ci soit une bombe. Si les deux maréchaux se confrontent, ils sont capturés tous les deux. Chaque joueur reçoit 1 maréchal."
+                   data-en="The most experienced soldier on the battlefield, the Marshal, with a rank of 10, is the strongest piece in your army. When attacking, the Marshal defeats any defending piece except a Bomb. If two Marshals fight each other, both are captured. Each player receives 1 Marshal.">
+                    The most experienced soldier on the battlefield, the Marshal,
+                    with a rank of 10, is the strongest piece in your army.
+                    When attacking, the Marshal defeats any defending piece except a Bomb.
+                    If two Marshals fight each other, both are captured.
+                    Each player receives 1 Marshal.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/marshal.jpg" class="marshal-img" alt="Stratego Marshal">
+            </div>
+        </section>
+
+        <!-- PIECE 3: GENERAL -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Le général" data-en="The General">
+                    The General
+                </h2>
+
+                <p data-fr="Tout aussi puissant que le maréchal, le général, de rang 9 est capable d'éliminer la majorité des pièces de l'adversaire. Seul le maréchal et les bombes sont capables de l'arrêter. Chaque joueur reçoit 1 général."
+                   data-en="Almost as powerful as the Marshal, the General, with a rank of 9, can defeat most enemy pieces. Only the Marshal and Bombs can stop the General. Each player receives 1 General.">
+                    Almost as powerful as the Marshal, the General,
+                    with a rank of 9, can defeat most enemy pieces.
+                    Only the Marshal and Bombs can stop the General.
+                    Each player receives 1 General.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/general.jpg" class="general-img" alt="Stratego General">
+            </div>
+        </section>
+
+        <!-- PIECE 4: COLONEL -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Le colonel" data-en="The Colonel">
+                    The Colonel
+                </h2>
+
+                <p data-fr="De rang 8 et moins puissant que le général, le colonel demeure tout de même très puissant. Chaque joueur reçoit 2 colonels."
+                   data-en="With a rank of 8, the Colonel is weaker than the General but remains a very powerful piece. Each player receives 2 Colonels.">
+                    With a rank of 8, the Colonel is weaker than the General
+                    but remains a very powerful piece.
+                    Each player receives 2 Colonels.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/colonel.jpg" class="colonel-img" alt="Stratego Colonel">
+            </div>
+        </section>
+
+        <!-- PIECE 5: MAJOR -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Le major" data-en="The Major">
+                    The Major
+                </h2>
+
+                <p data-fr="Doté d'un casque de dragon, le major est la terreur des sous-officiers. En effet, sa puissance de rang 7 le rend particulièrement redoutable. Cependant, un officier de rang supérieur aura bien vite fait de se débarrasser de lui, prenez en donc grand soin. Chaque joueur reçoit 3 majors."
+                   data-en="Wearing a dragon helmet, the Major strikes fear into lower-ranking officers. With a rank of 7, the Major is a formidable opponent. However, a higher-ranking officer can easily defeat a Major, so make sure to protect these valuable pieces. Each player receives 3 Majors.">
+                    Wearing a dragon helmet, the Major strikes fear into lower-ranking officers.
+                    With a rank of 7, the Major is a formidable opponent.
+                    However, a higher-ranking officer can easily defeat a Major,
+                    so make sure to protect these valuable pieces.
+                    Each player receives 3 Majors.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/major.jpg" class="major-img" alt="Stratego Major">
+            </div>
+        </section>
+
+        <!-- PIECE 6: CAPTAIN -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Le capitaine" data-en="The Captain">
+                    The Captain
+                </h2>
+
+                <p data-fr="Le capitaine est une pièce se situant à la limite de puissance entre les pièces. Son rang 6 fait de lui un redoutable adversaire. Chaque joueur reçoit 4 capitaines."
+                   data-en="The Captain is a piece that stands between the stronger and weaker ranks. With a rank of 6, the Captain is a dangerous opponent. Each player receives 4 Captains.">
+                    The Captain is a piece that stands between the stronger and weaker ranks.
+                    With a rank of 6, the Captain is a dangerous opponent.
+                    Each player receives 4 Captains.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/capitain.jpg" class="capiatin-img" alt="Stratego Captain">
+            </div>
+        </section>
+
+        <!-- PIECE 7: LIEUTENANT -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Le lieutenant" data-en="The Lieutenant">
+                    The Lieutenant
+                </h2>
+
+                <p data-fr="Le lieutenant révèle sa force lors de la fin la partie. Une fois que la majorité des officiers supérieurs ont été capturés, il se montre particulièrement puissant contre les rangs inférieurs. Chaque joueur reçoit 4 lieutenants."
+                   data-en="The Lieutenant reveals its true strength towards the end of the game. Once most higher-ranking officers have been captured, the Lieutenant becomes particularly effective against lower-ranking pieces. Each player receives 4 Lieutenants.">
+                    The Lieutenant reveals its true strength towards the end of the game.
+                    Once most higher-ranking officers have been captured,
+                    the Lieutenant becomes particularly effective against lower-ranking pieces.
+                    Each player receives 4 Lieutenants.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/lieutenant.jpg" class="lieutenant-img" alt="Stratego Lieutenant">
+            </div>
+        </section>
+
+        <!-- PIECE 8: SERGEANT -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Le sergent" data-en="The Sergeant">
+                    The Sergeant
+                </h2>
+
+                <p data-fr="Bien que faible, le sergent se montre particulièrement pratique pour éliminer les pièces pratiques de l'adversaire. Les démineurs, les éclaireurs et l'espion ne peuvent rien faire contre lui. Chaque joueur reçoit 4 sergents."
+                   data-en="Although relatively weak, the Sergeant is very useful for eliminating your opponent's special pieces. Miners, Scouts and the Spy are no match for a Sergeant. Each player receives 4 Sergeants.">
+                    Although relatively weak, the Sergeant is very useful
+                    for eliminating your opponent's special pieces.
+                    Miners, Scouts and the Spy are no match for a Sergeant.
+                    Each player receives 4 Sergeants.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/sergeant.jpg" class="sergeant-img" alt="Stratego Sergeant">
+            </div>
+        </section>
+
+        <!-- PIECE 9: MINER -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="Le démineur" data-en="The Miner">
+                    The Miner
+                </h2>
+
+                <p data-fr="Le démineur ne brille pas par son aptitude à se battre, son rang 3 le rendant très fragile. Cependant, il est le seul capable de vaincre les bombes de l'adversaire, car lorsqu'un démineur attaque une bombe, elle est retirée du plateau et le démineur prend sa place. Attention cependant, les démineurs ne sont pas des éclaireurs ! Ils sont très précieux en fin de partie. Veillez donc à les protéger correctement. Chaque joueur reçoit 5 démineurs."
+                   data-en="The Miner is not particularly strong in combat, as its rank of 3 makes it vulnerable to many enemy pieces. However, the Miner is the only piece capable of defusing enemy Bombs. When a Miner attacks a Bomb, the Bomb is removed from the board and the Miner takes its place. Be careful: Miners are not Scouts! They are extremely valuable towards the end of the game, so make sure to protect them. Each player receives 5 Miners.">
+                    The Miner is not particularly strong in combat,
+                    as its rank of 3 makes it vulnerable to many enemy pieces.
+                    However, the Miner is the only piece capable of defusing enemy Bombs.
+                    When a Miner attacks a Bomb, the Bomb is removed from the board
+                    and the Miner takes its place.
+
+                    Be careful: Miners are not Scouts!
+                    They are extremely valuable towards the end of the game,
+                    so make sure to protect them.
+                    Each player receives 5 Miners.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/demineur.jpg" class="demineur-img" alt="Stratego Miner">
+            </div>
+        </section>
+
+        <!-- PIECE 10: SCOUT -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="L'éclaireur" data-en="The Scout">
+                    The Scout
+                </h2>
+
+                <p data-fr="L'éclaireur a troqué sa force sur le champ de bataille pour augmenter sa vitesse. En effet, il peut se déplacer en ligne droite d'autant de cases qu'il le souhaite. Il est également la seule unité capable d'initier directement un combat, pour peu que la pièce qu'il attaque se trouve directement sur sa route. On attribuera le rôle de chair à canon à l'éclaireur car son rang 2 lui permet soit de révéler une pièce adverse, soit de vaincre l'espion. Chaque joueur reçoit 8 éclaireurs."
+                   data-en="The Scout has sacrificed strength for speed on the battlefield. Unlike most pieces, a Scout can move any number of empty squares in a straight line. It can also attack an enemy piece along its path, provided no other piece blocks the way. With a rank of 2, Scouts are often used to reveal hidden enemy pieces or capture the Spy. Each player receives 8 Scouts.">
+                    The Scout has sacrificed strength for speed on the battlefield.
+                    Unlike most pieces, a Scout can move any number of empty squares
+                    in a straight line.
+
+                    It can also attack an enemy piece along its path,
+                    provided no other piece blocks the way.
+
+                    With a rank of 2, Scouts are often used to reveal
+                    hidden enemy pieces or capture the Spy.
+                    Each player receives 8 Scouts.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/eclaireur.jpg" class="eclaireur-img" alt="Stratego Scout">
+            </div>
+        </section>
+
+        <!-- PIECE 11: SPY -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="L'espion" data-en="The Spy">
+                    The Spy
+                </h2>
+
+                <p data-fr="Le soldat le plus faible du champ de bataille. Son rang 1 le rend vulnérable à tous les ennemis. Il est la menace qui se tapit dans les ombres, car en attaquant le maréchal, il prend ce dernier par surprise et l'élimine ! Attention cependant, le maréchal tombe seulement si il est attaqué. Car lorsque le maréchal attaque l'espion, c'est l'espion qui tombe. Il tombera également contre toutes les autres pièces, attaquant ou défenseur. Chaque joueur reçoit 1 espion, le rendant très précieux."
+                   data-en="The Spy is the weakest soldier on the battlefield. With a rank of 1, it is vulnerable to almost every enemy piece. However, the Spy hides a deadly secret: when it attacks the Marshal, it surprises and captures the strongest piece in the game! Be careful, though. The Spy can only defeat the Marshal when attacking first. If the Marshal attacks the Spy, the Spy is captured instead. The Spy also loses against every other movable piece, whether attacking or defending. Each player receives only 1 Spy, making it extremely valuable.">
+                    The Spy is the weakest soldier on the battlefield.
+                    With a rank of 1, it is vulnerable to almost every enemy piece.
+
+                    However, the Spy hides a deadly secret:
+                    when it attacks the Marshal, it surprises and captures
+                    the strongest piece in the game!
+
+                    Be careful, though.
+                    The Spy can only defeat the Marshal when attacking first.
+                    If the Marshal attacks the Spy, the Spy is captured instead.
+
+                    The Spy also loses against every other movable piece,
+                    whether attacking or defending.
+
+                    Each player receives only 1 Spy, making it extremely valuable.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/espion.jpg" class="espion-img" alt="Stratego Spy">
+            </div>
+        </section>
+
+        <!-- PIECE 12: BOMB -->
+        <section class="piece-row">
+            <div class="description">
+                <h2 data-fr="La bombe" data-en="The Bomb">
+                    The Bomb
+                </h2>
+
+                <p data-fr="Pièges immobiles et mortels, elles ne peuvent ni bouger ni attaquer. Lorsqu'une pièce attaque une bombe, l'attaquant est détruit et la bombe reste en place. Seul un démineur est capable de la désamorcer. Chaque joueur reçoit 6 bombes."
+                   data-en="Bombs are immovable and deadly traps. They cannot move or attack. When an enemy piece attacks a Bomb, the attacking piece is captured and the Bomb remains in place. Only a Miner can defuse a Bomb. Each player receives 6 Bombs.">
+                    Bombs are immovable and deadly traps.
+                    They cannot move or attack.
+
+                    When an enemy piece attacks a Bomb,
+                    the attacking piece is captured and the Bomb remains in place.
+
+                    Only a Miner can defuse a Bomb.
+                    Each player receives 6 Bombs.
+                </p>
+            </div>
+
+            <div class="image-box">
+                <img src="img/bombe.jpg" class="bombe-img" alt="Stratego Bomb">
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="credits">
+            <h3>Credits</h3>
+            <p>Content created as part of a school project.</p>
+        </div>
+
+        <div class="sources">
+            <h3>Sources</h3>
+            <p>Sources by me</p>
+        </div>
+
+        <div class="auteur">
+            <p>Zoé Jimenez · 3MOCINF1 · Gymnase du Bugnon</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
